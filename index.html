@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22 Months with Khizha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-text">
+    <p class="small">Happy monthsary, Khizha</p>
+    <h1><span id="months">22</span> months</h1>
+    <p class="lead">of choosing you, every single day.</p>
+    <div class="count" aria-live="off">
+      <div><b id="d">0</b>days</div><div><b id="h">0</b>hours</div><div><b id="m">0</b>min</div><div><b id="s">0</b>sec</div>
+    </div>
+    <a class="btn" href="#poem">Read my poem for you</a>
+  </div>
+  <img class="strip" src="images/11.jpg" alt="Photobooth strip of us" data-open="10">
+</header>
+
+<main>
+<section id="story">
+  <h2>From the start, until now</h2>
+  <p class="sub">Tap any photo to open it. Use the arrow keys or swipe to move through them.</p>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<section id="poem">
+  <h2>How I admire you</h2>
+  <p class="sub">Tap the poem to read it one line at a time, or show it all.</p>
+  <article class="poem" id="poemBox"></article>
+  <div class="row"><button class="btn" id="nextLine">Next line</button><button class="btn ghost" id="allLines">Show all</button></div>
+</section>
+
+<section id="game">
+  <h2>Match our memories</h2>
+  <p class="sub">Find the pairs. Moves: <b id="moves">0</b></p>
+  <div class="board" id="board"></div>
+  <p class="win" id="win" hidden>You found every pair. Of course you did, you always find me.</p>
+  <button class="btn ghost" id="reset">Shuffle again</button>
+</section>
+
+<section id="letter">
+  <h2>One more thing</h2>
+  <button class="envelope" id="env" aria-expanded="false"><span>Tap to open</span></button>
+  <div class="note" id="note" hidden>
+    <p>Khizha,</p>
+    <p>Thank you for staying, for the patience, and for every ordinary day that you made feel like a date. I'm sorry for the times I wasn't at my best. You always stayed anyway.</p>
+    <p>Twenty-two months in, I'm still glad it's you. Happy monthsary, mahal ko. I love you.</p>
+    <p class="sign">Yours, CJ</p>
+  </div>
+</section>
+</main>
+
+<footer>Made by CJ for Khizha, with love.</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="x" id="close" aria-label="Close">&times;</button>
+  <button class="nav l" id="prev" aria-label="Previous">&#8249;</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="nav r" id="next" aria-label="Next">&#8250;</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
